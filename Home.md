@@ -14,7 +14,7 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 ### Before Hitting a Lobster
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_Before.png)
 ### After Hitting a Lobster and Losing a life
-![](hhttps://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_After.png)
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_After.png)
 ### List Top Songs
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20Top%20Songs.png)
 ### Black Box Tests on Menu Choice
