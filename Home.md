@@ -44,6 +44,8 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 | Key Press | 'W' | Nothing | Nothing | ok |
 | Key Press | 'J' | Nothing | Nothing | ok |
 ## Evaluation
+* The main thing I learnt was the user of object-oriented programming, helping to break up code and make it easier to tell what does what
+* There are still some improvements that I believe would make the game better:
 1. The game could have sound effects for when the crab eats a worm or for when it collides with a lobster.
 2. The counter for score could be fixed so that the score instantly goes to 5000 when the game ends so that on the final screen it displays 5000 rather than 4901. 
 3. The lives display could be turned into a counter.
