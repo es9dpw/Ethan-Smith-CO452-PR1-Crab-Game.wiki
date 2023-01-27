@@ -15,8 +15,20 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_Before.png)
 ### After Hitting a Lobster and Losing a life
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_After.png)
-### List Top Songs
-![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20Top%20Songs.png)
+### After Losing All Lives and Losing the Game
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lose_Screen.png)
+### After Gaining 1000 Score and 2 Worms Spawn at a Time and a 2nd Lobster Spawns
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/2_Worms_%26_Lobsters.png)
+### After Gaining 2000 Score and a 3rd Lobster Spawns
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Lobsters.png)
+### After Gaining 2500 Score and All Current Worms are Eaten so 3 Worms Spawn at a Time
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Worms.png)
+### After Gaining 3000 Score and a 4th Lobster Spawns
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/4_Lobsters.png)
+### After Gaining 4000 Score and a 5th Lobster Spawns
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/5_Lobsters.png)
+### After Gaining 5000 Score and the Player Winning the Game
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Win_Screen.png)
 ### Black Box Tests on Menu Choice
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
