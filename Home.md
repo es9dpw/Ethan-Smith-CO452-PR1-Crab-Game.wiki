@@ -29,33 +29,15 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/5_Lobsters.png)
 ### After Gaining 5000 Score and the Player Winning the Game
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Win_Screen.png)
-### Black Box Tests on Menu Choice
+### Black Box Tests on Movement Keys
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Menu Choice | 1 | Add song called | Add song called | ok |
-| Menu Choice | 2 | Remove song called | Remove song called | ok |
-| Menu Choice | 3 | List songs called | List songs called | ok |
-| Menu Choice | 4 | List top songs called | List top songs called | ok |
-| Menu Choice | 5 | Exit program | Exit program | ok |
-| Menu Choice | 0 | Error Message | Error Message | try again |
-| Menu Choice | 6 | Error Message | Error Message | try again |
-| Menu Choice | two | Error Message | Error Message | try again |
-### Black Box Tests on Add Song
-| Test | Data | Expected Result | Actual Result | Comment |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
-| Add Song | Song: "Holiday" Artist: "Green Day" Plays: "116219539" | Add song | Add song | ok |
-### Black Box Tests on Remove Song
-| Test | Data | Expected Result | Actual Result | Comment |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
-| Remove Song | Song: "Holiday" | Remove Song | Remove song | ok |
-| Remove Song | Song: "Non-Existent Song" | Song not found | Song not found | return to main menu |
-### Black Box Tests on Print Songs
-| Test | Data | Expected Result | Actual Result | Comment |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
-| List Songs | option: "3" | List All Songs | List All Songs | ok |
-| List Top Songs | Minimum Plays: "0" | List 10 Songs | List 10 Songs | ok |
-| List Top Songs | Minimum Plays: "100000000" | List 7 Songs | List 7 Songs | ok |
-| List Top Songs | Minimum Plays: "1000000000" | List 3 Songs | List 3 Songs | ok |
+| Key Press | 'UP' | Moves crab in direction it's facing | Moves crab in direction it's facing | ok |
+| Key Press | 'DOWN' | Moves crab in backwards | Moves crab backwards | ok |
+| Key Press | 'LEFT' | Rotates the crab left | Rotates the crab left | ok |
+| Key Press | 'RIGHT' | Rotates the crab right | Rotates the crab right | ok |
+| Key Press | 'R' | Nothing | Nothing | ok |
+| Key Press | 'R' | Nothing | Nothing | ok |
 ## Evaluation
 1. The Program could have database functionality added so songs are stored after the program is exited
 2. The program could have more ways of searching for the song you want to remove, such as being able to input an artist and have their songs listed to choose from to remove, or by showing songs under a certain number of plays.
