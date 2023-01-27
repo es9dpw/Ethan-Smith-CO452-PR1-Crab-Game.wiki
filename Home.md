@@ -25,7 +25,7 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/2_Worms_%26_Lobsters.png)
 ### After Gaining 2000 Score and a 3rd Lobster Spawns
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Lobsters.png)
-### After Gaining 2500 Score and All Current Worms are Eaten so 3 Worms Spawn at a Time
+### After Gaining 2600 Score and 3 Worms Spawn at a Time
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Worms.png)
 ### After Gaining 3000 Score and a 4th Lobster Spawns
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/4_Lobsters.png)
