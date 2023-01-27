@@ -6,6 +6,10 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 * Randomly spawning worms for the crab to eat
 * Lobsters that will hurt the crab if they collide
 * Increasing difficulty as the player gains more score
+## Design
+* I created 6 classes for this game: CrabWorld, Counter, Crab, Worm, HorizontalLobster, VerticalLobster.
+* The player controls the crab, the worms are randomly spawned in the world to be eaten by the crab and the Counter displays the score.
+* The two lobster classes are used in different orientations, as they are checking for different coordinate types (one is checking X coordinates, the other is checking Y coordinates) to make sure they keep wrapping around the world.
 ## Testing
 ### Beginning With 0 Score, 3 Lives and Explanation Text
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Score_%26_Text_Test_Before.png)
