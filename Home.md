@@ -7,14 +7,14 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 * Lobsters that will hurt the crab if they collide
 * Increasing difficulty as the player gains more score
 ## Testing
-### Main Menu
-![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Main%20Menu.png)
-### Add Song
-![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Add%20Song.png)
-### Remove Song
-![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Remove%20Song.png)
-### List All Songs
-![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20All%20Songs.png)
+### Beginning With 0 Score, 3 Lives and Explanation Text
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Score_%26_Text_Test_Before.png)
+### After Eating a Worm and Gaining 100 Score
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Score_%26_Text_Test_After.png)
+### Before Hitting a Lobster
+![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_Before.png)
+### After Hitting a Lobster and Losing a life
+![](hhttps://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_After.png)
 ### List Top Songs
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20Top%20Songs.png)
 ### Black Box Tests on Menu Choice
