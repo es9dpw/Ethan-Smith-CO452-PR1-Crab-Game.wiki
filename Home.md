@@ -47,7 +47,6 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 * The main thing I learnt was the user of object-oriented programming, helping to break up code and make it easier to tell what does what
 * There are still some improvements that I believe would make the game better:
 1. The game could have sound effects for when the crab eats a worm or for when it collides with a lobster.
-2. The counter for score could be fixed so that the score instantly goes to 5000 when the game ends so that on the final screen it displays 5000 rather than 4901. 
-3. The lives display could be turned into a counter.
-4. The game could have another type of worm that moves around and gives more points if eaten.
-5. The game could have another type of enemy that follows that player, making it harder as they can't stop and wait for lobsters to move.
+2. The lives display could be turned into a counter.
+3. The game could have another type of worm that moves around and gives more points if eaten.
+4. The game could have another type of enemy that follows that player, making it harder as they can't stop and wait for lobsters to move.
