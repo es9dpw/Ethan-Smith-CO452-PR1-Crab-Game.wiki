@@ -37,7 +37,8 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 | Key Press | 'LEFT' | Rotates the crab left | Rotates the crab left | ok |
 | Key Press | 'RIGHT' | Rotates the crab right | Rotates the crab right | ok |
 | Key Press | 'R' | Nothing | Nothing | ok |
-| Key Press | 'R' | Nothing | Nothing | ok |
+| Key Press | 'W' | Nothing | Nothing | ok |
+| Key Press | 'J' | Nothing | Nothing | ok |
 ## Evaluation
 1. The Program could have database functionality added so songs are stored after the program is exited
 2. The program could have more ways of searching for the song you want to remove, such as being able to input an artist and have their songs listed to choose from to remove, or by showing songs under a certain number of plays.
