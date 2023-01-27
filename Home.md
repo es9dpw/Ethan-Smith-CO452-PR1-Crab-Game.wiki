@@ -33,7 +33,7 @@ This is a game where you control the crab to eat the worms while avoiding the lo
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Key Press | 'UP' | Moves crab in direction it's facing | Moves crab in direction it's facing | ok |
-| Key Press | 'DOWN' | Moves crab in backwards | Moves crab backwards | ok |
+| Key Press | 'DOWN' | Moves crab backwards | Moves crab backwards | ok |
 | Key Press | 'LEFT' | Rotates the crab left | Rotates the crab left | ok |
 | Key Press | 'RIGHT' | Rotates the crab right | Rotates the crab right | ok |
 | Key Press | 'R' | Nothing | Nothing | ok |
